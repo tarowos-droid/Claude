@@ -1,0 +1,55 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "Today's breakfast, lunch and dinner from the family timetable, the kids' dinner plate, and tonight's prep job; changes each weekday",
+  "asked": "none",
+  "theme": null,
+  "manner": null,
+  "build": "word",
+  "ideas": [
+    {
+      "name": "Day tab menu",
+      "body": "split: a darker tab at the start holds the weekday, the three meals list on the ground beside it, the prep job last",
+      "move": "split",
+      "holds": "tab shows the day, rows show breakfast, lunch, dinner with the kids' line, last row the prep job",
+      "own": false,
+      "ground": "#2046B4, #173796, #F6DA6F, #FFFFFF, dark #132D77",
+      "rows": "meal symbol, then the dish; the meal of the hour in the accent",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Three meal tiers",
+      "body": "keys: three stacked flat bands, one per meal, the day on top",
+      "move": "keys",
+      "holds": "each band holds one meal name and dish",
+      "own": false,
+      "ground": "#FFF7EC, #FFC53D, #DF4F1C, #24378C, dark #15100C",
+      "rows": "band with meal word and dish",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Tonight's plate",
+      "body": "next: a large flat disc holds tonight's dinner, breakfast and lunch beside it",
+      "move": "plate",
+      "holds": "the disc holds the dinner, rows hold breakfast and lunch",
+      "own": false,
+      "ground": "#FFFFFF, #DF4F1C, #FFE3D6, #24378C, dark #1A120E",
+      "rows": "meal word then dish",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Plain day card",
+      "body": "list: a short head with the day, then three meal rows and the prep line",
+      "move": "symbol",
+      "holds": "head shows the day, rows show meals, last line the prep job",
+      "own": false,
+      "ground": "#FFFFFF, #1F1A16, #6B6058, #DF4F1C, dark #121212",
+      "rows": "grey meal word over the dish",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}

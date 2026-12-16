@@ -1,0 +1,59 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "Today's breakfast, lunch and dinner from the family timetable, the kids' dinner plate, and tonight's prep job; changes each weekday",
+  "asked": "",
+  "theme": false,
+  "build": "word",
+  "things": ["dinner plate", "menu card with a day tab", "stacked food flask tiers", "fridge note", "cooking pot", "plantain slices"],
+  "ideas": [
+    {
+      "name": "Day tab menu",
+      "body": "jollof orange tab on the leading edge with the weekday, white menu card with three meal rows",
+      "holds": "tab shows the day, rows show breakfast, lunch, dinner with kids' line, footer strip shows tonight's job",
+      "detail": "no pictures of food, no borders",
+      "own": false,
+      "ground": "#FFFFFF, #DF4F1C, #FFC53D, #24378C, dark #1A120E",
+      "type": "rounded",
+      "rows": "small grey meal label over the dish in ink, dinner adds an indigo kids line",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Three tier flask",
+      "body": "three stacked rounded tiers, plantain yellow, jollof orange, indigo, one per meal",
+      "holds": "each tier holds one meal name, the lid holds the day",
+      "detail": "no handle or latch drawing",
+      "own": false,
+      "ground": "#FFF7EC, #FFC53D, #DF4F1C, #24378C, dark #15100C",
+      "type": "rounded",
+      "rows": "tier with meal word and dish",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Tonight's plate",
+      "body": "a big orange circle plate at the trailing side holding tonight's dinner, meals listed beside",
+      "holds": "plate holds dinner, list holds breakfast and lunch, rim text holds kids' plate",
+      "detail": "no cutlery",
+      "own": false,
+      "ground": "#FFFFFF, #DF4F1C, #FFE3D6, #24378C, dark #1A120E",
+      "type": "default",
+      "rows": "meal word then dish",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Plain day card",
+      "body": "white card, ink text, grey labels, one orange fork-knife icon",
+      "holds": "header shows day, rows show meals, last line shows tonight's job",
+      "detail": "no color fields",
+      "own": false,
+      "ground": "#FFFFFF, #1F1A16, #6B6058, #DF4F1C, dark #121212",
+      "type": "default",
+      "rows": "grey label left, dish right",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
